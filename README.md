@@ -1,7 +1,7 @@
  <escape></escape>
 <div align="center">
 
-# JOHNSON MWESIGA WILSON
+# JOHNSON WILSON
 
 ### Full-Stack Developer | AI & Machine Learning Engineer
 
