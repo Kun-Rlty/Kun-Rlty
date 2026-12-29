@@ -112,16 +112,25 @@ A platform designed to transform client and technical discovery into structured,
 
 ---
 
+
 ## `04` — GITHUB STATISTICS
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kun-Rlty&show_icons=true&theme=dark&hide_border=true&bg_color=171B19&title_color=48D597&icon_color=48D597&text_color=F1F5F2" alt="GitHub Statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kun-Rlty&layout=compact&theme=dark&hide_border=true&bg_color=171B19&title_color=48D597&text_color=F1F5F2" alt="Most Used Languages"/>
+  <img height="165"
+       src="https://github-stats-extended.vercel.app/api?username=Kun-Rlty&show_icons=true&theme=dark&hide_border=true&bg_color=171B19&title_color=48D597&icon_color=48D597&text_color=F1F5F2"
+       alt="GitHub Statistics"/>
+
+  <img height="165"
+       src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kun-Rlty&layout=compact&langs_count=8&theme=dark&hide_border=true&bg_color=171B19&title_color=48D597&text_color=F1F5F2"
+       alt="Most Used Languages"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Kun-Rlty&theme=dark&hide_border=true&background=171B19&ring=48D597&fire=48D597&currStreakLabel=48D597" alt="GitHub Contribution Streak"/>
+  <img width="70%"
+       src="https://streak-stats.demolab.com?user=Kun-Rlty&theme=dark&hide_border=true&background=171B19&ring=48D597&fire=48D597&currStreakLabel=48D597"
+       alt="GitHub Contribution Streak"/>
 </p>
+
 
 ## `05` — CURRENT INTERESTS
 
