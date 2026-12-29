@@ -1,5 +1,5 @@
 
-<h1 align="left" style="color:#48D597;">JOHNSON MWESIGA WILSON</h1>
+<h1 align="left" style="color:#48D597;">JOHNSON WILSON</h1>
 
 ### Full-Stack Developer | AI & Machine Learning
 
