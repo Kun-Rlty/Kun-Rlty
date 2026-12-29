@@ -1,137 +1,154 @@
- <escape></escape>
-<div align="center">
+# \<span style="color:#48D597;">JOHNSON WILSON\</span>
 
-# JOHNSON WILSON
+### Full-Stack Developer | AI & Machine Learning
 
-### Full-Stack Developer | AI & Machine Learning Engineer
+\<p>
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1000&color=48D597&center=false&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Developing+Full-Stack+Applications;Exploring+Artificial+Intelligence+%26+ML;Turning+Ideas+Into+Working+Systems](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=3500\&pause=1000\&color=48D597\&center=false\&vCenter=true\&width=650\&lines=Building+Practical+Software+Solutions;Developing+Full-Stack+Applications;Exploring+Artificial+Intelligence+%26+ML;Turning+Ideas+Into+Working+Systems)" alt="Typing SVG" />
+\</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00D084&center=true&vCenter=true&width=600&lines=Building+Practical+Software+Solutions;Full-Stack+Development;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Working+Systems)](https://git.io/typing-svg)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Kun--Rlty-181717?style=for-the-badge&logo=github)](https://github.com/Kun-Rlty)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/johnson-wilson-a36496336/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johnwilly648@gmail.com)
-
-</div>
+\<p>
+&#x20; \<a href="[https://github.com/Kun-Rlty](https://github.com/Kun-Rlty)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Kun--Rlty-48D597?style=for-the-badge&logo=github&logoColor=white&labelColor=202923](https://img.shields.io/badge/GitHub-Kun--Rlty-48D597?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=202923)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/johnson-wilson-a36496336/](https://www.linkedin.com/in/johnson-wilson-a36496336/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-48D597?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=202923](https://img.shields.io/badge/LinkedIn-Connect-48D597?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=202923)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:johnwilly648\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-48D597?style=for-the-badge&logo=gmail&logoColor=white&labelColor=202923](https://img.shields.io/badge/Email-Contact-48D597?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=202923)" alt="Email"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-## About Me
+## `01` — ABOUT ME
 
-I am a Computer Engineering student with a strong interest in full-stack software development, system architecture, database engineering and applied artificial intelligence.
+I am a Computer Engineering professional focused on building practical software solutions and developing my skills in full-stack development and artificial intelligence.
 
-I focus on developing practical technology solutions that address real-world problems, with an emphasis on building reliable, maintainable and scalable applications.
+My interests include designing backend systems, developing responsive user interfaces, managing relational databases, and exploring how AI and machine learning can solve real-world problems.
 
-- Building full-stack applications and backend systems.
-- Exploring AI and Machine Learning applications.
-- Interested in software architecture and database design.
-- Continuously improving my engineering and problem-solving skills.
-- Interested in transforming ideas into useful software products.
+I value structured development, maintainable code, problem-solving, and continuous learning.
 
-## Technical Skills
+```text
+FOCUS       Full-Stack Development | AI & Machine Learning
+BACKEND     Java | Spring Boot | REST APIs
+FRONTEND    React | TypeScript | JavaScript
+DATABASE    PostgreSQL
+INTERESTS   Software Engineering | AI | Automation
+```
+
+## `02` — TECHNICAL STACK
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Java-202923?style=for-the-badge&logo=openjdk&logoColor=48D597](https://img.shields.io/badge/Java-202923?style=for-the-badge\&logo=openjdk\&logoColor=48D597)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Python-202923?style=for-the-badge&logo=python&logoColor=48D597](https://img.shields.io/badge/Python-202923?style=for-the-badge\&logo=python\&logoColor=48D597)"/>
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-202923?style=for-the-badge&logo=typescript&logoColor=48D597](https://img.shields.io/badge/TypeScript-202923?style=for-the-badge\&logo=typescript\&logoColor=48D597)"/>
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-202923?style=for-the-badge&logo=javascript&logoColor=48D597](https://img.shields.io/badge/JavaScript-202923?style=for-the-badge\&logo=javascript\&logoColor=48D597)"/>
+\</p>
 
 **Frontend Development**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/React-202923?style=for-the-badge&logo=react&logoColor=48D597](https://img.shields.io/badge/React-202923?style=for-the-badge\&logo=react\&logoColor=48D597)"/>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-202923?style=for-the-badge&logo=html5&logoColor=48D597](https://img.shields.io/badge/HTML5-202923?style=for-the-badge\&logo=html5\&logoColor=48D597)"/>
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-202923?style=for-the-badge&logo=css3&logoColor=48D597](https://img.shields.io/badge/CSS3-202923?style=for-the-badge\&logo=css3\&logoColor=48D597)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Vite-202923?style=for-the-badge&logo=vite&logoColor=48D597](https://img.shields.io/badge/Vite-202923?style=for-the-badge\&logo=vite\&logoColor=48D597)"/>
+\</p>
 
-**Backend Development**
+**Backend & Database**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Spring_Boot-202923?style=for-the-badge&logo=springboot&logoColor=48D597](https://img.shields.io/badge/Spring_Boot-202923?style=for-the-badge\&logo=springboot\&logoColor=48D597)"/>
+&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-202923?style=for-the-badge&logo=postgresql&logoColor=48D597](https://img.shields.io/badge/PostgreSQL-202923?style=for-the-badge\&logo=postgresql\&logoColor=48D597)"/>
+&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-202923?style=for-the-badge&logo=fastapi&logoColor=48D597](https://img.shields.io/badge/REST_APIs-202923?style=for-the-badge\&logo=fastapi\&logoColor=48D597)"/>
+\</p>
 
-**Databases & Tools**
+**Tools & Workflow**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Git-202923?style=for-the-badge&logo=git&logoColor=48D597](https://img.shields.io/badge/Git-202923?style=for-the-badge\&logo=git\&logoColor=48D597)"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-202923?style=for-the-badge&logo=github&logoColor=48D597](https://img.shields.io/badge/GitHub-202923?style=for-the-badge\&logo=github\&logoColor=48D597)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Maven-202923?style=for-the-badge&logo=apachemaven&logoColor=48D597](https://img.shields.io/badge/Maven-202923?style=for-the-badge\&logo=apachemaven\&logoColor=48D597)"/>
+\</p>
 
-## Featured Projects
+## `03` — FEATURED PROJECTS
 
-### 1. CPDTS — Customer Payment & Debt Tracking System
+### 01. CPDTS — Customer Payment & Debt Tracking System
 
-A multi-company customer payment and debt tracking platform designed for business financial record management.
+**A multi-company platform for managing customer debts, invoices, payments, and financial records.**
 
-**Key engineering areas:**
-- Multi-company access management.
-- Role-based and permission-based authorization.
+Developed for JEIMAX INVESTMENTS COMPANY and KAMWERUKA SECURITY & SAFETY ADMINISTRATOR CO. LTD.
+
+**Key areas:**
+
 - Customer and invoice management.
 - Payment recording and verification.
-- Partial payment allocation.
-- Financial reporting and audit trails.
-- PostgreSQL database migrations.
+- Payment allocation and outstanding balance tracking.
+- Company-based access and role permissions.
+- Audit trail and financial reporting.
 
-**Technology:** Java, Spring Boot, PostgreSQL, React, TypeScript.
+**Technology:** Java · Spring Boot · PostgreSQL · React · TypeScript · Flyway
 
-[View Repository](https://github.com/Kun-Rlty/CPDTS_Project)
-
-### 2. SpecForge — Requirements Engineering Platform
-
-A platform designed to transform client and technical discovery into structured, traceable software specification packages.
-
-**Architecture:**
-- React and TypeScript frontend.
-- Spring Boot backend.
-- PostgreSQL database.
-- Client intake and developer authentication.
-- Requirements compilation and traceability.
-- Audit trail and document generation.
-
-**Technology:** Java, Spring Boot, React, TypeScript, PostgreSQL.
-
-[View Repository](https://github.com/Kun-Rlty/specforge)
-
-## Other Development Repositories
-
-Additional projects and development work:
-
-- [MITUMBAMOTO](https://github.com/Kun-Rlty/mitumbamoto)
-- [JEIMAX](https://github.com/Kun-Rlty/jeimax)
-- [ELMKUSOMA](https://github.com/Kun-Rlty/ELMKUSOMA--JW)
-
-## GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kun-Rlty&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kun-Rlty&layout=compact&theme=transparent&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Kun-Rlty&theme=transparent&hide_border=true)
-
-</div>
-
-## Current Learning & Interests
-
-- Advanced Full-Stack Development.
-- Artificial Intelligence and Machine Learning.
-- Deep Learning and Data Science.
-- Software Engineering and System Architecture.
-- Building practical technology solutions.
-
-## Let's Connect
-
-I am interested in collaborating on meaningful software projects, exchanging technical knowledge and exploring opportunities in software engineering and artificial intelligence.
-
-- **Email:** johnwilly648@gmail.com
-- **LinkedIn:** [Johnson Wilson](https://www.linkedin.com/in/johnson-wilson-a36496336/)
-- **GitHub:** [@Kun-Rlty](https://github.com/Kun-Rlty)
+[Explore CPDTS Repository →](https://github.com/Kun-Rlty/CPDTS_Project)
 
 ---
 
-<div align="center">
+### 02. SpecForge — Software Requirements Engineering Platform
 
-*"Building technology that solves real-world problems."*
+**A platform designed to transform client and technical discovery into structured, traceable software specification documents.**
 
-![Profile Views](https://komarev.com/ghpvc/?username=Kun-Rlty&color=00D084&style=flat-square&label=PROFILE+VIEWS)
+**Key areas:**
 
-</div>
+- Requirements collection and management.
+- Public project intake.
+- Developer authentication.
+- Specification compilation.
+- Document and diagram generation.
+- Audit trail and requirements traceability.
+
+**Technology:** Java · Spring Boot · PostgreSQL · React · Vite
+
+[Explore SpecForge Repository →](https://github.com/Kun-Rlty/specforge)
+
+---
+
+## `04` — GITHUB STATISTICS
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Kun-Rlty&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=171B19&title_color=48D597&icon_color=48D597&text_color=F1F5F2](https://github-readme-stats.vercel.app/api?username=Kun-Rlty\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=171B19\&title_color=48D597\&icon_color=48D597\&text_color=F1F5F2)" alt="GitHub Statistics"/>
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Kun-Rlty&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=171B19&title_color=48D597&text_color=F1F5F2](https://github-readme-stats.vercel.app/api/top-langs/?username=Kun-Rlty\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=171B19\&title_color=48D597\&text_color=F1F5F2)" alt="Most Used Languages"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=Kun-Rlty&theme=dark&hide_border=true&background=171B19&ring=48D597&fire=48D597&currStreakLabel=48D597](https://streak-stats.demolab.com?user=Kun-Rlty\&theme=dark\&hide_border=true\&background=171B19\&ring=48D597\&fire=48D597\&currStreakLabel=48D597)" alt="GitHub Contribution Streak"/>
+\</p>
+
+## `05` — CURRENT INTERESTS
+
+- Building scalable full-stack applications.
+- Exploring artificial intelligence and machine learning.
+- Developing data-driven solutions to practical problems.
+- Improving software architecture and backend engineering.
+- Applying technology to real-world challenges.
+
+## `06` — CONNECT
+
+\<p>
+&#x20; \<a href="mailto\:johnwilly648\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-johnwilly648%40gmail.com-202923?style=flat-square&logo=gmail&logoColor=48D597](https://img.shields.io/badge/Email-johnwilly648%40gmail.com-202923?style=flat-square\&logo=gmail\&logoColor=48D597)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/johnson-wilson-a36496336/](https://www.linkedin.com/in/johnson-wilson-a36496336/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Johnson%20Wilson-202923?style=flat-square&logo=linkedin&logoColor=48D597](https://img.shields.io/badge/LinkedIn-Johnson%20Wilson-202923?style=flat-square\&logo=linkedin\&logoColor=48D597)"/>
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Kun-Rlty&label=PROFILE+VIEWS&color=48D597&style=flat-square](https://komarev.com/ghpvc/?username=Kun-Rlty\&label=PROFILE+VIEWS\&color=48D597\&style=flat-square)" alt="Profile views"/>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>\<code>BUILD • TEST • IMPROVE • REPEAT\</code>\</sub>
+\</p>
